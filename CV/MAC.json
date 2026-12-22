@@ -44,7 +44,7 @@
             "startDate": "2025-04-01",
             "challenges": [
               {
-                "description": "Trabajo en WinOps, una plataforma de operaciones para aerolíneas comerciales, de carga, ACMI y aviación ejecutiva.\n\n- **DevOps e infraestructura:** monté y mantengo los pipelines de despliegue en Azure DevOps, con entornos separados de pruebas y producción y políticas de rama que ejecutan los tests en cada PR. Llevo la infraestructura de Azure donde corren los servicios: App Services con Docker, PostgreSQL Flexible Server en red privada, permisos con Entra ID y plantillas ARM.\n- **IA:** investigo sobre IA y la aplico a proyectos existentes, tanto dentro del software como en el proceso de desarrollo. Configuré en el repositorio cómo usa el equipo los agentes de IA.\n- **Planificación de tripulaciones:** aplico ideas de auto crew (asignación automática de tripulaciones) y mejoro la visualización del schedule.\n- **Arquitectura:** refactoricé y modularicé gran parte del código heredado, separando dominio de infraestructura con DDD y Clean Architecture.\n- **Mobile:** decido la arquitectura de las apps y las desarrollo en Kotlin, Jetpack Compose y Kotlin Multiplatform.\n- **Equipo:** participo en las decisiones técnicas y doy charlas internas sobre Clean Code, testing y patrones de diseño."
+                "description": "Trabajo en WinOps, una plataforma de operaciones para aerolíneas comerciales, de carga, ACMI y aviación ejecutiva.\n\n- **DevOps e infraestructura:** monté y mantengo los pipelines de despliegue en Azure DevOps, con entornos separados de pruebas y producción y políticas de rama que ejecutan los tests en cada PR. Llevo la infraestructura de Azure donde corren los servicios: App Services con Docker, Azure SQL (SQL Server) con DTUs en un pool compartido, permisos con Entra ID y plantillas ARM.\n- **IA:** investigo sobre IA y la aplico a proyectos existentes, tanto dentro del software como en el proceso de desarrollo. Configuré en el repositorio cómo usa el equipo los agentes de IA.\n- **Planificación de tripulaciones:** aplico ideas de auto crew (asignación automática de tripulaciones) y mejoro la visualización del schedule.\n- **Arquitectura:** refactoricé y modularicé gran parte del código heredado, separando dominio de infraestructura con DDD y Clean Architecture.\n- **Mobile:** decido la arquitectura de las apps y las desarrollo en Kotlin, Jetpack Compose y Kotlin Multiplatform.\n- **Equipo:** participo en las decisiones técnicas y doy charlas internas sobre Clean Code, testing y patrones de diseño."
               }
             ],
             "competences": [
@@ -73,7 +73,7 @@
                 "type": "technology"
               },
               {
-                "name": "PostgreSQL",
+                "name": "SQLServer",
                 "type": "technology"
               }
             ]
