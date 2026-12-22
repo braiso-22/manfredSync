@@ -40,6 +40,48 @@
         },
         "roles": [
           {
+            "name": "Arquitecto de software y responsable de Android",
+            "startDate": "2025-04-01",
+            "challenges": [
+              {
+                "description": "Trabajo en WinOps, una plataforma de operaciones para aerolíneas comerciales, de carga, ACMI y aviación ejecutiva.\n\n- **DevOps e infraestructura:** monté y mantengo los pipelines de despliegue en Azure DevOps, con entornos separados de pruebas y producción y políticas de rama que ejecutan los tests en cada PR. Llevo la infraestructura de Azure donde corren los servicios: App Services con Docker, PostgreSQL Flexible Server en red privada, permisos con Entra ID y plantillas ARM.\n- **Planificación de tripulaciones:** aplico ideas de auto crew (asignación automática de tripulaciones) y mejoro la visualización del schedule.\n- **Arquitectura:** refactoricé y modularicé gran parte del código heredado, separando dominio de infraestructura con DDD y Clean Architecture.\n- **Mobile:** decido la arquitectura de las apps y las desarrollo en Kotlin, Jetpack Compose y Kotlin Multiplatform.\n- **Equipo:** participo en las decisiones técnicas y doy charlas internas sobre Clean Code, testing y patrones de diseño."
+              }
+            ],
+            "competences": [
+              {
+                "name": ".Net Core",
+                "type": "technology"
+              },
+              {
+                "name": "Azure",
+                "type": "technology"
+              },
+              {
+                "name": "Azure DevOps",
+                "type": "technology"
+              },
+              {
+                "name": "Docker",
+                "type": "technology"
+              },
+              {
+                "name": "Kotlin",
+                "type": "technology"
+              },
+              {
+                "name": "PostgreSQL",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "organization": {
+          "name": "Cwellt Software S.L."
+        },
+        "roles": [
+          {
             "name": "Desarrollador Android",
             "startDate": "2023-10-01",
             "finishDate": "2025-04-01",
