@@ -42,9 +42,10 @@
           {
             "name": "Desarrollador Android",
             "startDate": "2023-10-01",
+            "finishDate": "2025-04-01",
             "challenges": [
               {
-                "description": "Programador Mobile y FullStack con Kotlin, .NET y React en varios proyectos relacionados con la gestion de vuelos y personal de aerolineas."
+                "description": "Desarrollé las apps Android de WinOps, una plataforma de operaciones para aerolíneas, en Kotlin y Jetpack Compose. También probé las versiones de iOS y trabajé en el backend .NET y el frontend React cuando hacía falta.\n\nTrabajé en la gestión de vuelos, tripulaciones y personal de aerolínea, desde definir cómo debía funcionar cada funcionalidad hasta llevarla a producción."
               }
             ]
           }
