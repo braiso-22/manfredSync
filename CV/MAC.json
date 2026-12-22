@@ -192,6 +192,12 @@
       },
       {
         "skill": {
+          "name": "Azure DevOps",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
           "name": "Docker",
           "type": "technology"
         }
@@ -295,6 +301,12 @@
       {
         "skill": {
           "name": "PHP",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "PostgreSQL",
           "type": "technology"
         }
       },
@@ -522,19 +534,19 @@
         "type": "technology"
       },
       {
-        "name": "Apple iOS",
+        "name": "Azure",
         "type": "technology"
       },
       {
-        "name": "Git",
+        "name": "Azure DevOps",
+        "type": "technology"
+      },
+      {
+        "name": "Docker",
         "type": "technology"
       },
       {
         "name": "Kotlin",
-        "type": "technology"
-      },
-      {
-        "name": "TypeScript",
         "type": "technology"
       }
     ],
