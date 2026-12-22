@@ -1,0 +1,499 @@
+{
+  "$schema": "https://raw.githubusercontent.com/getmanfred/mac/v0.5/schema/schema.json",
+  "settings": {
+    "language": "ES",
+    "MACVersion": "0.5"
+  },
+  "aboutMe": {
+    "profile": {
+      "name": "Brais",
+      "surnames": "Fernández Vázquez",
+      "title": "Programador Android",
+      "description": "Soy un chico al que le encanta la informática, la música y los videojuegos.\nActualmente estoy en mi segundo empleo, con la empresa Cwellt Software.\nEstoy encargado de la parte Mobile de Android aunque también resuelvo bugs y hago features para el back(en .NET) y el front(React)",
+      "avatar": {
+        "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/24/04/12/444476c2-dd3b-4bf3-a930-a76c8e1c8d4c_linkedin-photo-60389.linkedin-photo-60389",
+        "alt": "24/04/12/444476c2-dd3b-4bf3-a930-a76c8e1c8d4c_linkedin-photo-60389.linkedin-photo-60389"
+      },
+      "location": {
+        "notes": "Autocompleted using Google Maps API (id: ChIJTVd08fx8Lg0R7t9cCQ01R2o)",
+        "country": "España",
+        "region": "Galicia",
+        "municipality": "La Coruña"
+      }
+    },
+    "relevantLinks": [
+      {
+        "type": "linkedin",
+        "URL": "https://linkedin.com/in/brais-fern%C3%A1ndez-v%C3%A1zquez-93490a211"
+      },
+      {
+        "type": "github",
+        "URL": "https://github.com/braiso-22/"
+      }
+    ]
+  },
+  "experience": {
+    "jobs": [
+      {
+        "organization": {
+          "name": "Cwellt Software S.L."
+        },
+        "roles": [
+          {
+            "name": "Desarrollador Android",
+            "startDate": "2023-10-01",
+            "challenges": [
+              {
+                "description": "Programador Mobile y FullStack con Kotlin, .NET y React en varios proyectos relacionados con la gestion de vuelos y personal de aerolineas."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "organization": {
+          "name": "NTT DATA Europe & Latam"
+        },
+        "roles": [
+          {
+            "name": "Junior Backend Engineer",
+            "startDate": "2022-07-01",
+            "finishDate": "2023-10-31",
+            "challenges": [
+              {
+                "description": "Programador en varios proyectos de Sanidad de Galicia y Asturias como: CRM100, OBSAMU, Valtermed y más."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "organization": {
+          "name": "NTT DATA Europe & Latam"
+        },
+        "roles": [
+          {
+            "name": "Becario",
+            "startDate": "2022-03-01",
+            "finishDate": "2022-06-30",
+            "challenges": [
+              {
+                "description": "Programador en prácticas para NTT Data en Public sector and Health"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "knowledge": {
+    "languages": [
+      {
+        "name": "EN",
+        "fullName": "Inglés",
+        "level": "Full professional proficiency"
+      },
+      {
+        "name": "ES",
+        "fullName": "Español",
+        "level": "Native or bilingual proficiency"
+      },
+      {
+        "name": "GL",
+        "fullName": "Gallego",
+        "level": "Full professional proficiency"
+      }
+    ],
+    "hardSkills": [
+      {
+        "skill": {
+          "name": ".Net Core",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "API",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Android",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Android SDK",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Android Studio",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Apple iOS",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Azure",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Docker",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Git",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Gitflow",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "HTML",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "JUnit",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Java",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "JavaFX",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "JavaScript",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "JetPack",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Jira",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Jupyter",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Kafka",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Kotlin",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "LinQ",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Maven",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Numpy",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Oracle",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "PHP",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "PyCharm",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "PySpark",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "PyTorch",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Python",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "React",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Retrofit",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "SQL",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Scala",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "SciPy",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Scratch",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Selenium",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "TypeScript",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Visual Studio Code",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "XCode",
+          "type": "technology"
+        }
+      }
+    ],
+    "studies": [
+      {
+        "studyType": "officialDegree",
+        "degreeAchieved": true,
+        "name": "Ciclo Formativo de Grado Superior, Desarrollo de aplicaciones multiplataforma",
+        "startDate": "2020-09-01",
+        "institution": {
+          "name": "Ies Fernando Wirtz"
+        },
+        "finishDate": "2022-06-30"
+      },
+      {
+        "studyType": "officialDegree",
+        "degreeAchieved": true,
+        "name": "Curso de especialización , Inteligencia artificial y Bigdata ",
+        "startDate": "2022-11-01",
+        "institution": {
+          "name": "Ies Fernando Wirtz"
+        },
+        "finishDate": "2023-04-30"
+      }
+    ],
+    "softSkills": [
+      {
+        "skill": {
+          "name": "Aprendizaje Continuo",
+          "type": "practice"
+        }
+      },
+      {
+        "skill": {
+          "name": "Pensamiento analítico",
+          "type": "practice"
+        }
+      },
+      {
+        "skill": {
+          "name": "Trabajo en equipo",
+          "type": "practice"
+        }
+      }
+    ]
+  },
+  "careerPreferences": {
+    "contact": {
+      "publicProfiles": [
+        {
+          "URL": "https://linkedin.com/in/brais-fern%C3%A1ndez-v%C3%A1zquez-93490a211",
+          "type": "linkedin"
+        },
+        {
+          "URL": "https://github.com/braiso-22/",
+          "type": "github"
+        }
+      ]
+    },
+    "preferences": {
+      "preferredCompetences": [
+        {
+          "name": "Android",
+          "type": "technology"
+        },
+        {
+          "name": "Apple iOS",
+          "type": "technology"
+        },
+        {
+          "name": "Google Firebase",
+          "type": "technology"
+        },
+        {
+          "name": "Java",
+          "type": "technology"
+        },
+        {
+          "name": "Kotlin",
+          "type": "technology"
+        },
+        {
+          "name": "MySQL",
+          "type": "technology"
+        },
+        {
+          "name": "Python",
+          "type": "technology"
+        },
+        {
+          "name": "Rust",
+          "type": "technology"
+        },
+        {
+          "name": "SQLite",
+          "type": "technology"
+        },
+        {
+          "name": "Selenium",
+          "type": "technology"
+        },
+        {
+          "name": "Swift",
+          "type": "technology"
+        },
+        {
+          "name": "SwiftUI",
+          "type": "technology"
+        },
+        {
+          "name": "TypeScript",
+          "type": "technology"
+        }
+      ],
+      "discardedCompetences": [
+        {
+          "name": "PHP",
+          "type": "technology"
+        }
+      ],
+      "preferredRoles": [
+        "Backend Developer",
+        "Full-stack Developer",
+        "Mobile Developer"
+      ]
+    },
+    "status": "searchingActively",
+    "requirements": {
+      "contractTypes": [
+        "permanent"
+      ]
+    }
+  },
+  "manfredSpecificData": {
+    "mainStackTechs": [
+      {
+        "name": "Android",
+        "type": "technology"
+      },
+      {
+        "name": "Apple iOS",
+        "type": "technology"
+      },
+      {
+        "name": "Git",
+        "type": "technology"
+      },
+      {
+        "name": "Kotlin",
+        "type": "technology"
+      },
+      {
+        "name": "TypeScript",
+        "type": "technology"
+      }
+    ],
+    "desiredJobDescription": "Me gustaría un trabajo en el que pueda participar en proyectos innovadores o que tengan tecnologías modernas y en el que pueda relacionarme con un equipo y dar mi punto de vista sobre su estructura y puesta en marcha.\n\nPrefiero proyectos Mobile(Android/Kotlin) e IA aunque también estoy dispuesto a trabajar en FullStack.\n\nMe gustaría que en mi día a día se siga una metodología agile como scrum y que el repositorio tenga un proceso completo de CI/CD con tests y Pull Requests.\n\nPrefiero un horario flexible y semi-presencialidad.",
+    "goodPractices": "Desde que leí Clean Code siempre intento aplicar sus principios, ahora estoy leyendo Clean Architecture y haré lo mismo.\n\nEn mis proyectos android siempre sigo una arquitectura MVVM separando por Features, y dentro de cada feature las capas de Domain, Data y Presentation.\n\nMe interesa mucho el tema de Testing y estoy formandome para poner el practica TDD."
+  }
+}
